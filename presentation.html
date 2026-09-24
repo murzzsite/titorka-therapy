@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Презентация — Екатерина Титаренко</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="doc-header">
+  <div class="wrap doc-bar">
+    <a href="index.html" class="logo"><span class="logo__name">Екатерина Титаренко</span><span class="logo__role">психолог, онлайн</span></a>
+    <div class="doc-bar__actions">
+      <a href="materials.html" class="btn btn-ghost btn-sm">Все материалы</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap doc-hero">
+  <span class="eyebrow">Продающая презентация</span>
+  <h1>Екатерина Титаренко — психолог онлайн</h1>
+  <p>Эту страницу можно отправить прямо в переписке вместо PDF — открывается с телефона, коротко объясняет формат работы и стоимость.</p>
+</main>
+
+<section class="wrap doc-section">
+  <h2>Почему именно так</h2>
+  <div class="usp-grid">
+    <div class="usp"><span class="usp__num">300+</span><p>часов практики, постоянная супервизия и личная терапия</p></div>
+    <div class="usp"><span class="usp__num">5</span><p>методов в работе — КПТ, EMDR, эмоционально-образная терапия, логотерапия, сократовский диалог</p></div>
+    <div class="usp"><span class="usp__num">100%</span><p>онлайн-формат — работа из любого города и часового пояса</p></div>
+  </div>
+
+  <h2>Что входит в работу</h2>
+  <div class="material-grid">
+    <div class="material-card">
+      <div class="material-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+      <h3>Первая встреча</h3>
+      <p>Знакомство и разбор запроса, определяем формат и частоту дальнейшей работы.</p>
+    </div>
+    <div class="material-card">
+      <div class="material-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21c-4-3-8-6.5-8-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4.5-4 8-8 11z"/></svg></div>
+      <h3>Регулярная работа</h3>
+      <p>Индивидуальные сессии по 60 минут, в темпе, который подходит именно вам.</p>
+    </div>
+    <div class="material-card">
+      <div class="material-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg></div>
+      <h3>EMDR с травматичным опытом</h3>
+      <p>Бережная работа с тяжёлыми воспоминаниями методом ДПДГ (EMDR).</p>
+    </div>
+  </div>
+
+  <h2>Стоимость</h2>
+  <div class="doc-price-table">
+    <div class="doc-price-row doc-price-row--head"><span>Формат</span><span>Что входит</span><span>Стоимость</span></div>
+    <div class="doc-price-row"><span>Разовая консультация</span><span>Индивидуальная сессия, 60 минут</span><span>3 300 ₽ / 38 €</span></div>
+    <div class="doc-price-row"><span>Пакет 4 сессии</span><span>Регулярная работа, раз в неделю</span><span>13 200 ₽</span></div>
+  </div>
+
+  <h2>Пример расчёта</h2>
+  <div class="calc-box">
+    <h3>Месяц регулярной работы</h3>
+    <div class="calc-row"><span>4 сессии по 60 минут, раз в неделю</span><b>13 200 ₽</b></div>
+    <div class="calc-total"><span>Итого в месяц</span><b>13 200 ₽</b></div>
+  </div>
+  <p style="color:var(--clr-ink-soft); font-size:14px; margin-bottom:40px;">Формат и частота обсуждаются индивидуально на первой встрече — не обязательно сразу договариваться о долгой работе.</p>
+
+  <h2>Следующий шаг</h2>
+  <div class="script-block">
+    <p>Оставьте заявку на сайте или напишите напрямую в Telegram — коротко обсудим ваш запрос и подберём подходящее время для знакомства.</p>
+    <a href="https://t.me/titorka" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:12px;">Написать в Telegram @titorka</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-bottom">
+    <span>© <span id="year"></span> Екатерина Титаренко. Материал подготовлен под ваш оффер.</span>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
