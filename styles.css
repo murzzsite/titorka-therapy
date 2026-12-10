@@ -267,3 +267,12 @@ section { padding: 96px 0; }
   .doc-price-row { grid-template-columns: 1fr !important; text-align: left; gap: 4px; }
   .doc-price-row span:last-child { text-align: left !important; }
 }
+
+@media (max-width: 560px) {
+  .header__inner { gap: 10px; padding: 14px 16px; }
+  .header__actions { gap: 6px; }
+  .logo__name { font-size: 15px; }
+  .header__actions .btn-sm { padding: 9px 14px; font-size: 13px; }
+  .price-table th, .price-table td { padding: 12px 10px; font-size: 13px; overflow-wrap: anywhere; }
+  .price-table th { letter-spacing: 0; font-size: 11px; }
+}
