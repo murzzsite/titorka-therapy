@@ -1,0 +1,40 @@
+{
+  "siteName": "Екатерина Титаренко",
+  "siteUrl": "https://murzzsite.github.io/titorka-therapy",
+  "lang": "ru",
+  "repo": "murzzsite/titorka-therapy",
+  "ref": "J76MXVHPJ2",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи психолога Екатерины Титаренко о созависимости, тяжёлых эмоциях и переменах",
+  "homeTitle": "Статьи",
+  "author": {
+    "name": "Екатерина Титаренко",
+    "jobTitle": "психолог",
+    "type": "Person"
+  },
+  "ctaTitle": "Если что-то откликнулось",
+  "ctaText": "Напишите пару слов о своей ситуации: отвечу и предложу время для консультации онлайн.",
+  "ctaButton": "Записаться на консультацию",
+  "ctaUrl": "/#form",
+  "disclaimer": "Материал носит информационный характер, не содержит диагнозов и не заменяет консультацию психолога или врача. Результат работы у каждого свой и заранее не гарантируется. Консультации проводятся только для взрослых, от 18 лет.",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "f297f8262ab792f58186eb2d69d68ced",
+  "previewSecret": "641c4041acc74e2e",
+  "theme": {
+    "accent": "var(--clr-accent)",
+    "accent-soft": "color-mix(in srgb, var(--clr-accent) 8%, #ffffff)",
+    "bg": "var(--clr-bg)",
+    "surface": "var(--clr-card)",
+    "ink": "var(--clr-ink)",
+    "text": "var(--clr-ink)",
+    "soft": "var(--clr-ink-soft)",
+    "line": "var(--clr-line)"
+  }
+}
