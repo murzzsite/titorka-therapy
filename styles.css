@@ -129,7 +129,7 @@ section { padding: 96px 0; }
 .fact b { display: block; color: var(--clr-ink); font-family: var(--ff-head); font-size: 15px; margin-bottom: 2px; }
 
 /* ===== Отзывы ===== */
-.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.reviews-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 780px; margin: 0 auto; }
 .review { background: var(--clr-card); border: 1px solid var(--clr-line); border-radius: var(--radius); padding: 28px; }
 .review__stars { color: var(--clr-gold); font-size: 15px; margin-bottom: 12px; }
 .review p { font-family: var(--ff-quote); font-size: 18px; font-style: italic; color: var(--clr-ink); margin-bottom: 16px; }
